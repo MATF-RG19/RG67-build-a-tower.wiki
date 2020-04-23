@@ -11,3 +11,4 @@
 ## Plan za sledecu nedelju:
 
 * Pomeranje kamere
+* Prekid kada se blok ne poklopi sa prethodnim
