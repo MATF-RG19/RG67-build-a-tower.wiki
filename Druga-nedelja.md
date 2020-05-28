@@ -6,7 +6,7 @@
 * Iscrtavanje vec spustenih blokova
 
 ### Screenshot:
-![](https://github.com/MATF-RG19/RG67-build-a-tower/blob/master/Screenshots/Screenshot2.png)
+![](https://github.com/MATF-RG19/RG67-build-a-tower/blob/master/Screenshots/druga_nedelja.png)
 
 ## Plan za sledecu nedelju:
 
