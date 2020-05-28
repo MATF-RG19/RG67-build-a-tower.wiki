@@ -4,7 +4,7 @@
 *  Podesavanje osvetljenja
 
 ## _Screenshot_: 
-![](https://github.com/MATF-RG19/RG67-build-a-tower/blob/master/Screenshots/Screenshot1.png)
+![](https://github.com/MATF-RG19/RG67-build-a-tower/blob/master/Screenshots/prva_nedelja.png)
 
 ### Plan za sledecu nedelju:
 * Postavljanje animacije - pomeranje kocke levo-desno i spustanje kocke
